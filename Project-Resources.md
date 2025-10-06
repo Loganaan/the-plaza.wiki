@@ -1,3 +1,3 @@
 # Figma
 
-## Database Schema
+# Database Schema
